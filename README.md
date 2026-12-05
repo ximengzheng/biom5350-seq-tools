@@ -1,3 +1,11 @@
 # biom5350-seq-tools
-Edited on GitHub to test git pull.
-Sequence utilities for BIOM5350
+A Python script for summarizing DNA sequences in a FASTA file.
+
+## Usage
+
+    python gc_content.py example.fasta
+
+The script prints the length, GC percentage, and AT percentage of each sequence, followed by the mean GC percentage across all sequences.
+
+Ximeng Zheng, BIOM5350
+
